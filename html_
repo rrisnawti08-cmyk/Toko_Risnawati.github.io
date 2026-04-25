@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>E-Commerce Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+    <h1>Toko Online</h1>
+
+    <div class="produk">
+      <div class="card">
+          <img src="sepatu.jpg" width="150">
+              <h3>Sepatu</h3>
+                  <p>Rp 150.000</p>
+                      <button onclick="beli()">Beli</button>
+                        </div>
+                        </div>
+
+                        <script src="script.js"></script>
+                        </body>
+                        </html
